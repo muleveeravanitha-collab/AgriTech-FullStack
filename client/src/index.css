@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: #f8f8f1;
+    color: #26332b;
+    font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-display {
+    font-family: 'Outfit', 'Plus Jakarta Sans', system-ui, sans-serif;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-forest px-5 py-2.5 text-sm font-semibold text-white shadow-soft transition-all duration-200 hover:bg-forest-800 hover:-translate-y-0.5 active:translate-y-0 disabled:opacity-60 disabled:cursor-not-allowed;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl border border-forest/20 bg-white px-5 py-2.5 text-sm font-semibold text-forest transition-all duration-200 hover:bg-forest-50 hover:border-forest/40 disabled:opacity-60 disabled:cursor-not-allowed;
+  }
+
+  .btn-accent {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-harvest px-5 py-2.5 text-sm font-semibold text-charcoal shadow-soft transition-all duration-200 hover:bg-harvest-dark hover:-translate-y-0.5 disabled:opacity-60 disabled:cursor-not-allowed;
+  }
+
+  .card-surface {
+    @apply rounded-2xl border border-forest/10 bg-white shadow-soft transition-all duration-300;
+  }
+
+  .input-field {
+    @apply w-full rounded-xl border border-forest/15 bg-white px-4 py-2.5 text-sm text-charcoal placeholder:text-charcoal-muted/60 focus:border-forest focus:outline-none focus:ring-2 focus:ring-forest/15 transition;
+  }
+
+  .badge-pill {
+    @apply inline-flex items-center gap-1 rounded-full px-3 py-1 text-xs font-semibold;
+  }
+}
